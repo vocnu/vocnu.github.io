@@ -1,0 +1,16 @@
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  viewBox="0 0 16 16"
+  width="16"
+  height="16"
+  role="img"
+  aria-label="Vocnu"
+>
+  <title>Vocnu</title>
+  <rect width="16" height="16" rx="4.5" fill="#C6F135" />
+  <g fill="#101310">
+    <rect x="4" y="6" width="2" height="4" rx="1" />
+    <rect x="7" y="4" width="2" height="8" rx="1" />
+    <rect x="10" y="6" width="2" height="4" rx="1" />
+  </g>
+</svg>
